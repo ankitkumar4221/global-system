@@ -1,0 +1,20 @@
+--- GLOBAL ECO-SYSTEM MAP ---
+BASE PATH: /home/codespace/live_eco_system
+
+📂 live_eco_system/
+    📄 app.py
+    📄 harvester.py
+    📄 master_run.py
+    📂 data/
+        📂 workflows/
+            📄 registry.txt
+        📂 tutorials/
+        📂 movies/
+        📂 docs/
+
+[SANKET] 08:35:38 | AI_NEURAL_DENSITY reflects at 96% strength.
+[SANKET] 08:35:38 | OPEN_SOURCE_SYNERGY reflects at 96% strength.
+[SANKET] 08:35:38 | GLOBAL_NETWORK_FLOW reflects at 95% strength.
+[SANKET] 08:35:39 | GLOBAL_NETWORK_FLOW reflects at 86% strength.
+[TEST_CHECK] 08:35:39 | REFLECT_ENGINE status: OPTIMIZED
+[SANKET] 08:35:42 | ENERGY_WAVE_INDEX reflects at 99% strength.
